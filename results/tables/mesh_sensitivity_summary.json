@@ -1,0 +1,19 @@
+{
+  "n_cases": 9,
+  "n_per_regime": 3,
+  "mesh_lengths": [
+    2.0,
+    1.5,
+    1.0
+  ],
+  "baseline_mesh": 2.0,
+  "mesh_gradation": 1.2,
+  "max_abs_delta_refined_log10_k_eq": 0.045835534670745304,
+  "mean_abs_delta_refined_log10_k_eq": 0.018255174600790156,
+  "median_abs_delta_refined_log10_k_eq": 0.01655654354692615,
+  "baseline_seconds_mean": 1.9543594111196905,
+  "baseline_seconds_sd": 0.9290379549150011,
+  "refined_seconds_mean": 4.079033288884805,
+  "refined_seconds_sd": 1.8939859225481215,
+  "cost_ratio_refined_to_baseline": 2.087145929083662
+}
