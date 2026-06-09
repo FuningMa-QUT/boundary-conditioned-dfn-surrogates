@@ -1,0 +1,9 @@
+model,protocol,subset,n,r2,rmse,mae,bias,notes
+Ridge summary baseline,withheld_regimes,test_low,100,0.6455976036485749,0.36698735071421046,0.2670334987476393,0.16232532949281084,Best current low-regime extrapolator
+Ridge summary baseline,withheld_regimes,test_high,100,0.7513929039169229,0.20358303522967325,0.15556481090473756,-0.08398059211667713,Best current high-regime extrapolator
+ExtraTrees summary baseline,withheld_regimes,test_low,100,-4.091224954851582,1.3909576703663222,1.2561147936336876,1.2561147936336876,High-capacity model saturates toward training range
+ExtraTrees summary baseline,withheld_regimes,test_high,100,-4.0012358524909555,0.913110827444285,0.8170327042620944,-0.8170327042620944,High-capacity model saturates toward training range
+"Local surrogate, global ExtraTrees",withheld_regimes,test_low,100,-4.054821164852022,1.3859758661508603,1.2496067179663983,1.2496067179663983,Same extrapolation failure as ExtraTrees
+"Local surrogate, global ExtraTrees",withheld_regimes,test_high,100,-3.9366131353595515,0.907192334417389,0.8108879984210488,-0.8108879984210488,Same extrapolation failure as ExtraTrees
+Edge-aware multi-task ResGNN,withheld_regimes,test_low,100,-1.538373616453843,0.9821561511829536,0.8056710624694824,0.7982764434814453,Withheld low-permeability regime
+Edge-aware multi-task ResGNN,withheld_regimes,test_high,100,-4.463181490540708,0.954349913755175,0.8704204572737217,-0.8704204572737217,Withheld high-permeability regime

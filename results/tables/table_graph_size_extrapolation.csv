@@ -1,0 +1,9 @@
+model,protocol,subset,n,r2,rmse,notes
+Ridge summary baseline,graph_size_extrapolation,smaller_graphs,100,0.9650101923722176,0.46783171148887265,Transfer to smaller graph-size range
+Ridge summary baseline,graph_size_extrapolation,larger_graphs,100,0.9939760317523071,0.20902437152386685,Transfer to larger graph-size range
+ExtraTrees summary baseline,graph_size_extrapolation,smaller_graphs,100,0.9833370336094941,0.3228457238443571,Transfer to smaller graph-size range
+ExtraTrees summary baseline,graph_size_extrapolation,larger_graphs,100,0.9922441196934203,0.23717621736064246,Transfer to larger graph-size range
+"Local surrogate, global ExtraTrees",graph_size_extrapolation,smaller_graphs,100,0.9833370336094941,0.3228457238443571,Global branch in the regime-classified local-surrogate workflow
+"Local surrogate, global ExtraTrees",graph_size_extrapolation,larger_graphs,100,0.9920055499424062,0.24079634256465035,Global branch in the regime-classified local-surrogate workflow
+Edge-aware multi-task ResGNN,graph_size_extrapolation,smaller_graphs,100,0.8335805812499998,1.0202835355464779,Transfer to smaller graph-size range
+Edge-aware multi-task ResGNN,graph_size_extrapolation,larger_graphs,100,0.9718273706074667,0.45203210434760255,Transfer to larger graph-size range

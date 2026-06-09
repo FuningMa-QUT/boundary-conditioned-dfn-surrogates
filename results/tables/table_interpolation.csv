@@ -1,0 +1,7 @@
+model,protocol,subset,n,r2,rmse,mae,bias,notes
+Ridge summary baseline,stratified_interpolation,test,50,0.9916980462081936,0.23422848068242647,0.18022430417588034,-0.011952298234443855,Strong linear baseline
+ExtraTrees summary baseline,stratified_interpolation,test,50,0.9933953646003507,0.2089170907308979,0.15141902345874367,0.014387816715935862,Best current non-GNN summary baseline
+"Local surrogate, global ExtraTrees",stratified_interpolation,test,50,0.9934341804331439,0.2083022770276163,0.15326660990784075,0.01771807608573859,"Classification-first run, global branch"
+"Local surrogate, hard local",stratified_interpolation,test,50,0.981565521547959,0.3490317807399003,0.23860189243395766,0.04712693213435005,Regime-routed local regressors
+"Local surrogate, oracle local",stratified_interpolation,test,50,0.9924921753297967,0.22274430368116463,0.1833838013654566,-0.0026601710534881052,Diagnostic upper-bound routing
+Edge-aware multi-task ResGNN,stratified_interpolation,test,50,0.9703859616479548,0.44238293161073333,0.2954813039302826,0.0946174681186676,"GNN with boundary-aware node, edge, and path features"

@@ -1,0 +1,3 @@
+dataset,n,low_blocked,transition_low,transition_mid,transition_high,conductive,transition_fraction,largest_adjacent_gap
+Natural base,5000,1487,0,0,5,3508,0.001,8.21382471044692
+Boundary-aware v4,500,100,100,100,100,100,0.6,0.2794280801385387
